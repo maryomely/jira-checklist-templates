@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Markdown Checklists"
+  short_description: "Write Markdown checklists for the Smart Checklist app for Jira"
+  default_prompt: "Use $write-jira-checklist to create a Markdown checklist for Smart Checklist in Jira; if my process is unclear, ask what I want to accomplish, then choose a relevant starting point."
